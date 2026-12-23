@@ -5,6 +5,9 @@
 		"factoryName": {
 			"value": "ADFMegha2026"
 		},
+		"LS_AzureSqlDatabase1_password": {
+			"value": ""
+		},
 		"LS_ADLS_properties_typeProperties_url": {
 			"value": "https://stretailproject2026new.dfs.core.windows.net/"
 		},
@@ -19,6 +22,15 @@
 		},
 		"LS_PostgreSql_properties_typeProperties_username": {
 			"value": "neondb_owner"
+		},
+		"LS_AzureSqlDatabase1_properties_typeProperties_server": {
+			"value": "meghasql2026.database.windows.net"
+		},
+		"LS_AzureSqlDatabase1_properties_typeProperties_database": {
+			"value": "MeghaSQLDB2026"
+		},
+		"LS_AzureSqlDatabase1_properties_typeProperties_userName": {
+			"value": "megha"
 		}
 	}
 }
