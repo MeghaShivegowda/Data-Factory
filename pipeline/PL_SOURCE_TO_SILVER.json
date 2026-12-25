@@ -28,7 +28,7 @@
 						"referenceName": "AzureSqlTable1",
 						"type": "DatasetReference"
 					},
-					"firstRowOnly": false
+					"firstRowOnly": true
 				}
 			},
 			{
@@ -78,6 +78,9 @@
 		},
 		"variables": {
 			"test": {
+				"type": "String"
+			},
+			"start time": {
 				"type": "String"
 			}
 		},
